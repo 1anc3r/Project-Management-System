@@ -74,15 +74,26 @@
             </el-icon>
             <span>工具箱</span>
           </template>
-          <el-menu-item index="/tools/chengdu-T5">
-            <template #title>成都开发费用测算</template>
+          <el-menu-item index="/tools/meeting-minutes-generator">
+            <template #title>会议纪要工具</template>
           </el-menu-item>
-          <el-menu-item index="/tools/chengdu-T6">
-            <template #title>成都运维费用测算</template>
-          </el-menu-item>
-          <el-menu-item index="/tools/sichuan">
-            <template #title>四川项目费用测算</template>
-          </el-menu-item>
+          <el-sub-menu index="measurement-tools">
+            <template #title>
+              <span>项目费用测算工具</span>
+            </template>
+            <el-menu-item index="/tools/chengdu-T5">
+              <template #title>成都开发费用测算</template>
+            </el-menu-item>
+            <el-menu-item index="/tools/chengdu-T6">
+              <template #title>成都运维费用测算</template>
+            </el-menu-item>
+            <el-menu-item index="/tools/sichuan">
+              <template #title>四川项目费用测算</template>
+            </el-menu-item>
+          </el-sub-menu>
+          <!-- <el-menu-item index="/tools/project-cost-estimator">
+            <template #title>项目费用测算工具</template>
+          </el-menu-item> -->
           <el-menu-item index="/tools/convert">
             <template #title>数字转换工具</template>
           </el-menu-item>

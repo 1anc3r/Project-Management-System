@@ -76,6 +76,18 @@ const routes = [
             meta: { title: '四川项目费用测算' }
           },
           {
+            path: 'meeting-minutes-generator',   // 相对路径，实际访问 /tools/meeting-minutes-generator
+            name: 'MeetingMinutesGenerator',
+            component: () => import('@/views/tools/components/MeetingMinutesGenerator.vue'),
+            meta: { title: '会议纪要工具' }
+          },
+          {
+            path: 'project-cost-estimator',   // 相对路径，实际访问 /tools/project-cost-estimator
+            name: 'ProjectCostEstimator',
+            component: () => import('@/views/tools/components/ProjectCostEstimator.vue'),
+            meta: { title: '项目费用测算工具' }
+          },
+          {
             path: 'convert',   // 相对路径，实际访问 /tools/convert
             name: 'Converter',
             component: () => import('@/views/tools/components/Converter.vue'),
